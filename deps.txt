@@ -48,7 +48,7 @@ tensorflow-metadata==1.11.0
 tensorflow-probability==0.17.0
 toml==0.10.2
 tomli==2.0.1
-torch==1.12.1
+torch==2.13.0
 torchaudio==0.12.1
 torchsummary==1.5.1
 torchtext==0.13.1
